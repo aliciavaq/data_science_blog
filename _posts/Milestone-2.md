@@ -39,3 +39,6 @@ Voici une liste des caractéristiques créées pour cette question.
 | `shooter_skaters_pen` | Nombre de patineurs (sans le gardien) de l'équipe qui tire |
 | `opponent_skaters_pen` | Nombre de patineurs (sans le gardien) de l'équipe adverse |
 
+### Comparaison avec le situationCode 
+Nous avons identifié que notre suivi des pénalités concorde avec celui du situationCode pour 96,53% des tirs. 
+
