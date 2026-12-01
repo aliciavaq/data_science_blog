@@ -42,7 +42,7 @@ Voici une liste des caractéristiques créées pour cette question.
 ### Comparaison avec le situationCode 
 Nous avons identifié que notre suivi des pénalités concorde avec celui du situationCode pour 96,53% des tirs. 
 
-### Lien vers l'artéfact Wandb : https://forge.coreweave.com/wandb/IFT6758-2026-B07/Milestone2_Q4/artifacts/dataset/wpg_v_wsh_2017021065/v0/files/wpg_v_wsh_2017021065.table.json
+### Lien vers l'artéfact Wandb : https://forge.coreweave.com/wandb/IFT6758-2026-B07/Milestone2_Q4/artifacts/dataset/wpg_v_wsh_2017021065/v1/files/wpg_v_wsh_2017021065.table.json
 
 
 
