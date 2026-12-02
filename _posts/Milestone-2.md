@@ -97,7 +97,7 @@ The goal rate and cumulative goal plots show the same ranking. When we sort shot
 
 *Figure 7.2d – ROC curves of the 5 models on the 2023/24 playoffs test set.*
 
-All curves are noticeably noisier than in the regular season because the playoff set contains far fewer shots. This shows up mainly in the goal rate per percentile and in the reliability curves. In particular, the neural network is very overconfident at high probabilities: shots it assigns more than 0.8 become goals only 25–40% of the time, while XGBoost stays better calibrated. Overall, the ranking of the models and their ability to order shots are similar to the regular season, but calibration is less stable.
+All curves are noticeably noisier than in the regular season because the playoff set contains far fewer shots, fewer games. This shows up mainly in the goal rate per percentile and in the reliability curves. In particular, the neural network is very overconfident at high probabilities, for exemple, it says a shot has more than an 80% chance of being a goal, but only about 25–40% of those shots actually go in. While XGBoost stays better calibrated. Overall, the ranking of the models and their ability to order shots are similar to the regular season, but calibration is less stable.
 
 ## Question 8 
 
