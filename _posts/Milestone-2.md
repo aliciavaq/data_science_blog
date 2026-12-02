@@ -77,8 +77,10 @@ Here is a summary of the models :
 
 *Figure 7.1d – ROC curves of the 5 models on the 2023/24 regular season test set.*
 
+The goal rate and cumulative goal plots show the same ranking. When we sort shots from most to least dangerous according to XGBoost or the neural network we see that the top 20% of shots contain about 45% of all goals. The angle-only model does much worse because its cumulative curve is almost a straight diagonal line so it barely does better than picking shots at random. The reliability diagram shows whether the predicted probabilities are realistic. We observe that XGBoost is quite well calibrated up to about 0.75. Also, the neural network did not beat XGBoost, they both have the same AUC. 
 
-### Playoffs 2023/24
+
+### 7.2 Playoffs 2023/24
 <img width="640" height="480" alt="q7_playoffs_cumulative_goals" src="https://github.com/user-attachments/assets/5f895aae-00af-4795-8783-817829bcc24b" />
 
 *Figure 7.2a – Cumulative proportion of goals as a function of the shot probability percentile (2023/24 playoffs).*
@@ -94,6 +96,8 @@ Here is a summary of the models :
 <img width="640" height="480" alt="q7_playoffs_roc" src="https://github.com/user-attachments/assets/9ce1a627-ee29-4c69-ad5b-3ac061d1e65e" />
 
 *Figure 7.2d – ROC curves of the 5 models on the 2023/24 playoffs test set.*
+
+All curves are noticeably noisier than in the regular season because the playoff set contains far fewer shots. This shows up mainly in the goal rate per percentile and in the reliability curves. In particular, the neural network is very overconfident at high probabilities: shots it assigns more than 0.8 become goals only 25–40% of the time, while XGBoost stays better calibrated. Overall, the ranking of the models and their ability to order shots are similar to the regular season, but calibration is less stable.
 
 ## Question 8 
 
