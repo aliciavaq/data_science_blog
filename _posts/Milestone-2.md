@@ -61,6 +61,12 @@ Here is a summary of the models :
 | Neural network | 0,76 | 0.75 | 0.75 |
 
 ### Regular season 2023/24
+<img width="640" height="480" alt="q7_regular_cumulative_goals" src="https://github.com/user-attachments/assets/d2d88655-7a9e-4112-ae3f-02e7740e5aa1" />
+<img width="640" height="480" alt="q7_regular_goal_rate" src="https://github.com/user-attachments/assets/da709c89-f34f-48e7-ac97-89a7a877b452" />
+<img width="640" height="480" alt="q7_regular_reliability" src="https://github.com/user-attachments/assets/a9e18455-3336-4987-b92d-b164f2edda33" />
+<img width="640" height="480" alt="q7_regular_roc" src="https://github.com/user-attachments/assets/790460e4-0334-46db-a80f-a185f13946d7" />
+
+
 
 
 ### Playoffs 2023/24
