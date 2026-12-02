@@ -51,6 +51,15 @@ Our penalty tracking matches the situationCode for 96.53% of shots. The disagree
 ## Question 6 
 
 ## Question 7 
+Here is a summary of the models : 
+| Model | Validation AUC | Test AUC (regular season) | Test AUC (playoffs) |
+|---|---|---|---|
+| LR distance | 0.69 | 0.69 | 0.67 |
+| LR angle | 0.56 | 0.56 | 0.58 |
+| LR distance + angle | 0.71 | 0.72 | 0.69 |
+| Tuned XGBoost | 0.76 | 0.75 | 0.75 |
+| Neural network | 0,76 | 0.75 | 0.75 |
+
 
 ## Question 8 
 
