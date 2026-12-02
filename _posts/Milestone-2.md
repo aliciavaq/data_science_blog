@@ -21,7 +21,7 @@ Voici une liste des caractéristiques créées pour cette question.
 | `period` | Numéro de la période |
 | `x`, `y` | Coordonnées du tir sur la patinoire |
 | `distance` | Distance entre le tir et le filet attaqué |
-| `angle` | Angle du tir par rapport au filet |
+| `angle` | Angle du tir par rapport au filet, en degrés où 0 degré est face au filet |
 | `shot_type` | Type de tir (wrist, slap, snap, etc.) |
 | `last_event_type` | Type de l'événement juste avant le tir (faceoff, hit, giveaway, etc.) |
 | `last_x`, `last_y` | Coordonnées de l'événement précédent |
