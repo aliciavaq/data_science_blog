@@ -44,6 +44,14 @@ Nous avons identifié que notre suivi des pénalités concorde avec celui du sit
 
 ### Lien vers l'artéfact Wandb : https://forge.coreweave.com/wandb/IFT6758-2026-B07/Milestone2_Q4/artifacts/dataset/wpg_v_wsh_2017021065/v1/files/wpg_v_wsh_2017021065.table.json
 
+## Question 5 
+
+## Question 6 
+
+## Question 7 
+
+## Question 8 
+
 
 
 
