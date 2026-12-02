@@ -80,10 +80,20 @@ Here is a summary of the models :
 
 ### Playoffs 2023/24
 <img width="640" height="480" alt="q7_playoffs_cumulative_goals" src="https://github.com/user-attachments/assets/5f895aae-00af-4795-8783-817829bcc24b" />
+
+*Figure 7.2a – Cumulative proportion of goals as a function of the shot probability percentile (2023/24 playoffs).*
+
 <img width="640" height="480" alt="q7_playoffs_goal_rate" src="https://github.com/user-attachments/assets/222a295d-0688-4a5a-b072-3926a3a013ae" />
+
+*Figure 7.2b – Goal rate as a function of the shot probability percentile (2023/24 playoffs).*
+
 <img width="640" height="480" alt="q7_playoffs_reliability" src="https://github.com/user-attachments/assets/a6ddc34d-cf71-4115-aed4-64a86842006c" />
+
+*Figure 7.2c – Reliability diagram (2023/24 playoffs).*
+
 <img width="640" height="480" alt="q7_playoffs_roc" src="https://github.com/user-attachments/assets/9ce1a627-ee29-4c69-ad5b-3ac061d1e65e" />
 
+*Figure 7.2d – ROC curves of the 5 models on the 2023/24 playoffs test set.*
 
 ## Question 8 
 
