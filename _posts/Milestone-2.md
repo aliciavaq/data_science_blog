@@ -40,7 +40,8 @@ Voici une liste des caractéristiques créées pour cette question.
 | `opponent_skaters_pen` | Nombre de patineurs (sans le gardien) de l'équipe adverse |
 
 ### Comparaison avec le situationCode 
-Nous avons identifié que notre suivi des pénalités concorde avec celui du situationCode pour 96,53% des tirs. 
+Nous avons identifié que notre suivi des pénalités concorde avec celui du situationCode pour 96,53% des tirs. Les désaccords, environ 3,3% des tirs) proviennent de différentes sources. La principale est le fait que lorsqu'une équipe retire son gardien pour un attaquant supplémentaire, le situationCode compte 6 patineurs, alors que notre suivi, basé uniquement sur les pénalités, en compte 5 (6v5 contre 5v5). Il ne s'agit pas d'une erreur de notre suivi des pénalités, car cette information ne peut pas être déduite des pénalités. Si on exclut ces cas, la concordance monte à environ 99%. 
+
 
 ### Lien vers l'artéfact Wandb : https://forge.coreweave.com/wandb/IFT6758-2026-B07/Milestone2_Q4/runs/t5qki4af/artifacts?nw=nwuserarianechampagne2
 
