@@ -60,6 +60,11 @@ Here is a summary of the models :
 | Tuned XGBoost | 0.76 | 0.75 | 0.75 |
 | Neural network | 0,76 | 0.75 | 0.75 |
 
+### Regular season 2023/24
+
+
+### Playoffs 2023/24
+
 
 ## Question 8 
 
