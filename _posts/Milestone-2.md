@@ -60,12 +60,22 @@ Here is a summary of the models :
 | Tuned XGBoost | 0.76 | 0.75 | 0.75 |
 | Neural network | 0,76 | 0.75 | 0.75 |
 
-### Regular season 2023/24
+### 7.1 Regular season 2023/24
 <img width="640" height="480" alt="q7_regular_cumulative_goals" src="https://github.com/user-attachments/assets/d2d88655-7a9e-4112-ae3f-02e7740e5aa1" />
-<img width="640" height="480" alt="q7_regular_goal_rate" src="https://github.com/user-attachments/assets/da709c89-f34f-48e7-ac97-89a7a877b452" />
-<img width="640" height="480" alt="q7_regular_reliability" src="https://github.com/user-attachments/assets/a9e18455-3336-4987-b92d-b164f2edda33" />
+
+*Figure 7.1a – Cumulative proportion of goals as a function of the shot probability percentile (2023/24 regular season).*
+
+<img width="640" height="480" alt="q7_regular_goal_rate" src="https://github.com/user-attachments/assets/474366b6-d60e-4c13-900e-0bb0eb768c7a" />
+
+*Figure 7.1b – Goal rate as a function of the shot probability percentile (2023/24 regular season).*
+
+<img width="640" height="480" alt="q7_regular_reliability" src="https://github.com/user-attachments/assets/0e28c0bc-1034-482e-9830-bc37887300c1" />
+
+*Figure 7.1c – Reliability diagram (2023/24 regular season).*
+
 <img width="640" height="480" alt="q7_regular_roc" src="https://github.com/user-attachments/assets/790460e4-0334-46db-a80f-a185f13946d7" />
 
+*Figure 7.1d – ROC curves of the 5 models on the 2023/24 regular season test set.*
 
 
 ### Playoffs 2023/24
